@@ -15,7 +15,9 @@ In this lab you've learned the basics of number theory as it relates to subtract
 
 ### 1 - Explain the differences between our Half Adder from last lab and the Half Subtractor from this lab.
 
+
 ### 2 - What about the end around carry of One’s Complement makes it hard to use and implement?
+The end around carry of the One's complement makes it hard to use and implement because it involves the last carry to essentially be re-added to the result which means that it has to be added from the msb to the lsb.
 
 ### 3 - What is the edge case and problem with Two’s Complement number representation?
-
+If the msb is a 0, then it stays the same. Otherwise it gets inverted and 1 gets added to it.
