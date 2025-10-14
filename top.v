@@ -16,7 +16,7 @@ module top(
        .sum(led[5:2])
    );
     
-  twos_compliment(
+  twos_compliment third(
       .num(sw[9:2]),
       .complement(led[13:6])
   );

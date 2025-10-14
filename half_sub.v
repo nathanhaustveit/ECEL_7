@@ -5,7 +5,7 @@ module half_sub(
     output Bout
 );
 
-assign Y =  ~A & B | A & ~B;
+assign Y =  A ^ B;
 assign Bout = ~A & B;
 
 

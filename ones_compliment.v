@@ -35,8 +35,8 @@ full_adder thirdfirst(
 
 full_adder msbfirst(
     .A(A[3]),
-    .B(0),
-    .cin(around),
+    .B(B[3]),
+    .cin(carry[2]),
     .Y(outs[3]),
     .cout(around)
 );
@@ -45,7 +45,7 @@ full_adder msbfirst(
 full_adder lsbsecond(
     .A(outs[0]),
     .B(0),
-    .cin(0),
+    .cin(around),
     .Y(sum[0]),
     .cout(second_carry[0])
 );
